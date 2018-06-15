@@ -9,7 +9,7 @@ OnAGUI can :
   - run automated algorithms to match vocabulary items based on their label proximity
   - display the proposed alignment in a table in the center, so that we can review, adjust, delete or create more correspondances
 
-## Who created OnAGUI ?
+## Who created OnAGUI ?
 
 Laurent Mazuel and Jean Charlet at INSERM, in France.
 
@@ -23,7 +23,7 @@ To install OnAGUI :
 
 ## What are the included alignment algorithms ?
 
-  - I-Sub distance works best
+  - I-Sub distance works best. The algorithm is in [this java class](https://github.com/lmazuel/onagui/blob/master/src/main/java/fr/onagui/alignment/method/I_Sub.java), from [this paper](http://www.dit.unitn.it/~p2p/RelatedWork/Matching/A%20String%20Metric%20For%20Ontology%20Alignment.pdf)
   - Levensthein distance is a classic
   - Exact match on the labels
 
