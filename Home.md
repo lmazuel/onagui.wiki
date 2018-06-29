@@ -37,7 +37,19 @@ OnAGUI is available in French and English. You can contribute new translations b
 
   - [SKOS](https://www.w3.org/TR/2009/REC-skos-reference-20090818/) thesauri/vocabularies
   - [OWL](https://www.w3.org/TR/owl2-overview/) ontologies
-  - arbitrary [RDF](https://www.w3.org/2001/sw/wiki/RDF) with default labelling properties (dcterms:title, foaf:name, rdfs:label, etc.)
+  - arbitrary [RDF](https://www.w3.org/2001/sw/wiki/RDF) with common labelling properties; the supported label properties are :
+    - rdfs:label
+    - skos:prefLabel
+    - dcterms:title
+    - dc:title
+    - schema:name
+    - foaf:name
+    - and as alternative label properties :
+      - schema:alternateName
+      - skos:altLabel
+      - foaf:nick
+      - dcterms:alternative
+    - for more details see the class [RDFModelContainer](https://github.com/lmazuel/onagui/blob/master/src/main/java/fr/onagui/alignment/container/RDFModelContainer.java)
 
 ## In which formats can the alignment be exported ?
 
